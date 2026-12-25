@@ -9,10 +9,10 @@
 ## 🎮 Hemen Oyna!
 
 **🌐 Web Versiyonu (Tarayıcıda Oyna):**
-👉 **[https://42-istanbul-freelance.github.io/losev_iyilik_kahraman/](https://42-istanbul-freelance.github.io/losev_iyilik_kahraman/)**
+👉 **[https://42-istanbul-yapay-zeka.github.io/losev_iyilik_kahraman/](https://42-istanbul-yapay-zeka.github.io/losev_iyilik_kahraman/)**
 
 **� Android APK:**
-[Releases](https://github.com/42-Istanbul-Freelance/losev_iyilik_kahraman/releases) sayfasından en son APK dosyasını indirip Android cihazınıza yükleyebilirsiniz.
+[Releases](https://github.com/42-Istanbul-Yapay-Zeka/losev_iyilik_kahraman/releases) sayfasından en son APK dosyasını indirip Android cihazınıza yükleyebilirsiniz.
 
 ## 📱 Proje Hakkında
 
